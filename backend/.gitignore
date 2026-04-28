@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+*.pyc
+content_tracker.db
+uploads/*
+!uploads/.gitkeep

@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+venv/
+.venv/
+
+# Backend runtime data
+backend/content_tracker.db
+backend/uploads/*
+!backend/uploads/.gitkeep
+
+# Node/Vite
+node_modules/
+dist/
+.vite/
+
+# Environment and OS files
+.env
+.env.*
+!.env.example
+Thumbs.db
+.DS_Store
+
+# Local prompt/reference files
+Problem statement.pdf
